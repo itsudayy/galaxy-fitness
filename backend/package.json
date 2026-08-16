@@ -1,0 +1,22 @@
+{
+  "name": "galaxy-fitness-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "dev": "node --watch local-server.js",
+    "start": "node local-server.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.0.1",
+    "firebase-admin": "^12.3.1",
+    "mongoose": "^8.5.2",
+    "stripe": "^16.8.0"
+  }
+}
